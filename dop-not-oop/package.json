@@ -1,0 +1,12 @@
+{
+  "name": "dop-not-oop",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun run --watch index.ts"
+  },
+  "dependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
